@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xx6game.com/sitemap.xml
