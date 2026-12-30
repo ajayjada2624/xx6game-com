@@ -4,44 +4,40 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#120505">
-  <title>Contact Us – xx6game.com</title>
-  <meta name="description" content="Contact xx6game.com for XX6 Game guide updates, broken links, or support references.">
-  <meta name="robots" content="index, follow">
+  <title>Contact Us – XX6 Game Portal</title>
+  <meta name="description" content="Contact xx6game.com for guide corrections, partnership inquiries, or support references.">
   <link rel="canonical" href="https://xx6game.com/contact.html">
   <style>
-    :root{--bg:#120404;--panel:#1f0909;--accent:#fbbf24;--text:#fef2f2;--muted:#d6bcbc;--line:#451212}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,sans-serif;line-height:1.7}
-    header{background:#120404f2;border-bottom:1px solid var(--line);padding:12px 4%;display:flex;justify-content:space-between;align-items:center}
+    :root{--bg:#120404;--panel:#1f0909;--accent:#fbbf24;--text:#fef2f2;--muted:#d6bcbc;--line:#451212;--gold:#f59e0b}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,sans-serif;line-height:1.7}
+    header{background:#120404f2;border-bottom:1px solid var(--line);padding:12px 4%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
     .brand{color:var(--accent);font-weight:800;font-size:22px;text-decoration:none}
-    nav a{color:var(--accent);text-decoration:none;margin-left:16px;font-weight:700;font-size:14px}
-    main{max-width:780px;margin:auto;padding:36px 18px 70px}
-    h1{color:#fff}.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
-    label{display:block;color:var(--accent);font-weight:700;margin:14px 0 6px}
-    input,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#120404;color:var(--text);font-size:15px}
-    button{margin-top:16px;padding:12px 22px;border-radius:10px;border:1px solid var(--accent);background:#991b1b;color:#fff;font-weight:800;cursor:pointer}
-    footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:14px}footer a{color:var(--accent);margin:0 8px;text-decoration:none}
+    nav a{color:var(--accent);text-decoration:none;margin-left:14px;font-weight:700;font-size:14px}
+    main{max-width:760px;margin:auto;padding:34px 18px 70px}
+    .box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+    label{display:block;margin:12px 0 6px;color:var(--accent);font-weight:700}
+    input,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#120404;color:#fff;font-size:15px}
+    button{margin-top:16px;padding:12px 20px;border-radius:10px;border:1px solid var(--gold);background:linear-gradient(110deg,#dc2626,#991b1b);color:#fff;font-weight:800;cursor:pointer}
+    a{color:var(--accent)}
   </style>
 </head>
 <body>
-<header>
-  <a class="brand" href="/">XX6</a>
-  <nav><a href="/">Home</a><a href="new-games.html">New Games</a><a href="about.html">About</a><a href="disclaimer.html">Disclaimer</a><a href="privacy-policy.html">Privacy</a></nav>
-</header>
-<main>
-  <h1>Contact XX6 Game Portal</h1>
-  <div class="box">
-    <p style="color:var(--muted)">Support email: <a href="mailto:support@xx6game.com" style="color:var(--accent)">support@xx6game.com</a>. For account, OTP, or payout tickets, use the in-app support option inside XX6 Game.</p>
-    <form action="mailto:support@xx6game.com" method="post" enctype="text/plain">
-      <label for="name">Your Name</label>
-      <input id="name" name="name" type="text" required>
-      <label for="email">Email Address</label>
-      <input id="email" name="email" type="email" required>
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-  </div>
-</main>
-<footer><a href="/">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="disclaimer.html">Disclaimer</a><a href="privacy-policy.html">Privacy Policy</a></footer>
+  <header>
+    <a class="brand" href="/">XX6</a>
+    <nav><a href="/">Home</a><a href="new-games.html">New Games</a><a href="about.html">About Us</a><a href="disclaimer.html">Disclaimer</a></nav>
+  </header>
+  <main>
+    <div class="box">
+      <h1>Contact Us</h1>
+      <p>For portal feedback or content updates, email <a href="mailto:support@xx6game.com">support@xx6game.com</a>.</p>
+      <form onsubmit="event.preventDefault();document.getElementById('msg').textContent='Message noted locally. Please email support@xx6game.com for direct replies.';">
+        <label for="name">Your Name</label><input id="name" type="text" required>
+        <label for="email">Email Address</label><input id="email" type="email" required>
+        <label for="note">Message</label><textarea id="note" rows="4" required></textarea>
+        <button type="submit">Send Inquiry</button>
+        <p id="msg" style="color:#fde68a;margin-top:12px"></p>
+      </form>
+    </div>
+  </main>
 </body>
 </html>
